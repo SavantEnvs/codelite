@@ -1,0 +1,2 @@
+class A { public: virtual int bar(const char* s, int n = 3) const = 0; static void baz() throw(); template<typename T> T get(T&& t); };
+int Foo::bar(const char* s, int n) const { return 0; }

@@ -1,0 +1,21 @@
+# Title
+
+Some *em* and **strong** text with `code` and [link](http://example.com "t").
+
+> quote
+
+- [x] task
+- item
+
+1. one
+2. two
+
+```cpp
+int main() {}
+```
+
+|a|b|
+|:-|-:|
+|1|2|
+
+~~strike~~ https://auto.link &amp; &#x41;

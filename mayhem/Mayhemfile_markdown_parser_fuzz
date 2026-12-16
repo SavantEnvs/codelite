@@ -1,0 +1,9 @@
+project: savantenvs/codelite
+target: markdown_parser_fuzz
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/markdown_parser_fuzz/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/markdown_parser_fuzz
+    libfuzzer: true
+    timeout: 5

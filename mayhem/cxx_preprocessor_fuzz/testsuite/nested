@@ -1,0 +1,8 @@
+/* comment */
+#if 1
+# if (1 << 4) == 16 && 7 % 3 == 1
+#  define OK 1
+# endif
+#endif
+// line
+#define STR "a\"b"
