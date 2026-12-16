@@ -1,0 +1,3 @@
+Returns `std::string` **value**
+
+@param x the input

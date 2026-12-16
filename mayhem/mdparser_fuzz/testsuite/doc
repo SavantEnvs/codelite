@@ -1,0 +1,11 @@
+# Heading
+Hello **bold** and *italic* `code` text
+
+```
+block code
+```
+- list item
+1. numbered
+---
+[link](http://x) ~~strike~~
+> quote

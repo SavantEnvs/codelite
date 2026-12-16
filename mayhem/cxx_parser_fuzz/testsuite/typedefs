@@ -1,0 +1,1 @@
+typedef std::map<int, long> IntMap; typedef unsigned int uint; typedef struct tagS { int a; } S, *PS;

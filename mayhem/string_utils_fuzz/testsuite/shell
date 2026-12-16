@@ -1,0 +1,1 @@
+g++ -I"/usr/include/my dir" -DNAME=\"x\" -o out main.cpp && echo "done" ; ls | grep foo

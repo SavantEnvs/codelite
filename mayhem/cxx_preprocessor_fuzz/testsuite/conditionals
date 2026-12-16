@@ -1,0 +1,17 @@
+#define A 1
+#define VER 0x0302
+#if defined(A) && (A + 2) > 2 || !defined(Z)
+#define B(x) ((x)*2)
+#elif VER >= 0x0300
+#define C
+#else
+#error no
+#endif
+#ifdef B
+#undef A
+#endif
+#ifndef X
+#include "missing.h"
+#include <vector>
+#endif
+int main(){ return B(1); }

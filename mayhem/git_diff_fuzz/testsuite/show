@@ -1,0 +1,20 @@
+commit 0123456789abcdef
+Author: A <a@b>
+Date:   Mon
+
+    message
+
+diff --git a/foo.c b/foo.c
+index 1..2 100644
+--- a/foo.c
++++ b/foo.c
+@@ -1,2 +1,2 @@
+-a
++b
+ c
+diff --git a/dir/bar.h b/dir/bar.h
+new file mode 100644
+--- /dev/null
++++ b/dir/bar.h
+@@ -0,0 +1 @@
++x
